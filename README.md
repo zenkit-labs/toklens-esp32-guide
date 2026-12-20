@@ -259,3 +259,7 @@ light.pin_bl = 38; light.invert = false;
 - **天线线**：买到的 FPC 天线线长 11cm、很硬，只能弯不能折。外壳按 [走线图](images/antenna-route.png) 留了槽，不要换别的走法。
 - **屏幕 SPI 频率**：目前 40MHz，实物稳定后可改成 80MHz（`display.h`）。
 - **NFC 调谐电容 C13** 贴的是 10pF 估算值。装壳、贴铁氧体后如果读卡距离短，可以试 6.8pF 或 12pF。
+
+## License
+
+**MIT + No Claude (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies.
